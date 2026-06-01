@@ -1,0 +1,28 @@
+{
+  "name": "davey-3d-creator-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": ".\\node_modules\\.bin\\vite.cmd --host 127.0.0.1 --config vite.config.ts --configLoader runner",
+    "build": ".\\node_modules\\.bin\\tsc.cmd -b && .\\node_modules\\.bin\\vite.cmd build --config vite.config.ts --configLoader runner",
+    "preview": ".\\node_modules\\.bin\\vite.cmd preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@splinetool/react-spline": "^4.0.0",
+    "framer-motion": "^12.18.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
